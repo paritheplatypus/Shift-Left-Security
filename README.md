@@ -4,8 +4,6 @@
 
 ## Module Overview
 
-**Target audience:** Upper-division undergrad or grad students in a cloud/DevOps track  
-**Estimated time:** 2–3 class sessions + 1 lab  
 **Prerequisites:** Basic CI/CD familiarity, some experience with containers and package managers
 
 ---
@@ -30,13 +28,13 @@ Define the full scope — source code, dependencies, build tools, CI/CD systems,
 
 ### 1.2 Real-world case studies
 
-Walk through 2–3 incidents that illustrate different attack vectors:
+Incidents that illustrate different attack vectors:
 
 - **XZ Utils (2024)** — a long-game social engineering attack on a maintainer
 - **event-stream (2018)** — malicious code injected into a legitimate npm package
 - **SolarWinds (2020)** — build system compromise, not source code
 
-Each case study should map to a specific supply chain stage so students can see *where* in the pipeline the attack entered.
+Each case study maps to a specific supply chain stage so students can see *where* in the pipeline the attack entered.
 
 ### 1.3 Anatomy of a transitive dependency attack
 
