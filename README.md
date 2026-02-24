@@ -1,6 +1,4 @@
-# Shift-Left-Security
-
-# Module Outline: Shift-Left Security for the Software Supply Chain
+# Shift-Left Security for the Software Supply Chain
 
 ---
 
